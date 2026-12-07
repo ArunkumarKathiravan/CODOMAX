@@ -1,5 +1,7 @@
 # Assignment 3 — Business Data Analysis Using SQL
 
+**Open the live HTML report:** https://arunkumarkathiravan.github.io/CODOMAX/assignment-3/report.html
+
 An original MySQL 8+ analysis of a **synthetic** shop dataset. The four tables represent customers, products, orders, and order items. Historical sale prices are stored on order items, so later changes to a product's current price do not rewrite revenue.
 
 ## Run in MySQL
