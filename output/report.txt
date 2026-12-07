@@ -1,0 +1,16 @@
+STUDENT PERFORMANCE REPORT
+Students: 20
+Complete records: 17
+Missing subject scores: 3
+Missing scores by subject: Math: 1, Science: 1, English: 1
+Averages use available scores. Grades require all three scores.
+Grade bands: A >=90, B >=80, C >=70, D >=60, E >=50, F <50.
+For this project, passing means an overall average >=50.
+Class average (complete records): 68.80
+Pass rate (complete records): 76.5%
+Highest average student ID(s): S015
+Students with average below 50: 4
+Highest mean subject: English
+Lowest mean subject: Math
+Review missing scores before drawing conclusions; subject means may use different students.
+Low scores suggest opportunities for support, not explanations of their causes.
