@@ -2,6 +2,8 @@
 
 A beginner Python project for Module 01, Week 1. It uses Pandas for CSV analysis, NumPy for grade classification and histogram bins, and Matplotlib for three charts.
 
+**Live HTML report:** https://arunkumarkathiravan.github.io/CODOMAX/report.html
+
 ## Run locally
 
 Use Python 3.10 or newer. From this project folder:
