@@ -1,0 +1,15 @@
+order_id,order_date,status,customer_id,customer_name,region,product_id,product_name,category,quantity,unit_price,line_revenue
+101,2026-01-05,Completed,1,Asha,Chennai,1,Notebook,Stationery,2,80,160
+101,2026-01-05,Completed,1,Asha,Chennai,2,Pen Pack,Stationery,1,120,120
+102,2026-01-12,Completed,2,Bala,Coimbatore,3,Desk Lamp,Electronics,1,900,900
+102,2026-01-12,Completed,2,Bala,Coimbatore,4,USB Drive,Electronics,1,500,500
+103,2026-02-03,Completed,1,Asha,Chennai,1,Notebook,Stationery,1,80,80
+103,2026-02-03,Completed,1,Asha,Chennai,5,Water Bottle,Accessories,2,350,700
+104,2026-02-18,Cancelled,3,Charu,Chennai,3,Desk Lamp,Electronics,1,900,900
+105,2026-02-21,Completed,4,Dev,Madurai,4,USB Drive,Electronics,2,500,1000
+106,2026-03-04,Completed,3,Charu,Chennai,2,Pen Pack,Stationery,3,120,360
+106,2026-03-04,Completed,3,Charu,Chennai,5,Water Bottle,Accessories,1,350,350
+107,2026-03-19,Completed,2,Bala,Coimbatore,1,Notebook,Stationery,4,80,320
+107,2026-03-19,Completed,2,Bala,Coimbatore,3,Desk Lamp,Electronics,1,900,900
+108,2026-03-22,Completed,1,Asha,Chennai,2,Pen Pack,Stationery,2,120,240
+108,2026-03-22,Completed,1,Asha,Chennai,4,USB Drive,Electronics,1,500,500
