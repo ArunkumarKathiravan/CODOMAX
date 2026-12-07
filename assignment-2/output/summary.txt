@@ -1,0 +1,12 @@
+PALMER PENGUINS DATA ANALYSIS
+Raw records: 344
+Exact duplicate rows removed: 0
+Clean records: 342
+Rows removed for missing measurements: 2
+Missing sex in raw data: 11; labeled Unknown in clean data.
+Mean body mass by species (g): Gentoo 5076.0, Chinstrap 3733.1, Adelie 3700.7
+Flipper length / body mass Pearson correlation: 0.871
+Penguins with body mass >= 5000 g: 67
+Species are not evenly distributed across islands in this sample.
+Correlation and group differences are descriptive; they do not prove causation.
+Missing measurements and sampling differences limit generalization.

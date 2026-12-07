@@ -1,0 +1,6 @@
+,bill_length_mm,bill_length_mm,bill_length_mm,bill_depth_mm,bill_depth_mm,bill_depth_mm,flipper_length_mm,flipper_length_mm,flipper_length_mm,body_mass_g,body_mass_g,body_mass_g
+,count,mean,median,count,mean,median,count,mean,median,count,mean,median
+species,,,,,,,,,,,,
+Adelie,151,38.79,38.80,151,18.35,18.40,151,189.95,190.00,151,3700.66,3700.00
+Chinstrap,68,48.83,49.55,68,18.42,18.45,68,195.82,196.00,68,3733.09,3700.00
+Gentoo,123,47.50,47.30,123,14.98,15.00,123,217.19,216.00,123,5076.02,5000.00
