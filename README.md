@@ -41,6 +41,8 @@ Passing is defined here as an overall average of at least 50, not a minimum in e
 
 The `output` folder contains student results, subject statistics, missing-value counts, a text findings report, and PNG charts of subject means, grade counts, and complete-record average scores. Running again replaces files with the same names in the selected output folder.
 
+Open `report.html` in a browser for a formatted report with findings, a summary table, and the three charts. Keep the `output` folder beside the HTML file so its chart images load.
+
 Review `output/report.txt` for calculated findings. Missing scores can affect subject comparisons, and this small synthetic dataset cannot establish why students perform differently.
 
 ## Submission
